@@ -1,0 +1,21 @@
+# Core Data & ML
+pandas>=1.3.0
+numpy>=1.21.0
+scikit-learn>=1.0.0
+
+# Gradient Boosting
+xgboost>=1.5.0
+
+# Class Imbalance Handling
+imbalanced-learn>=0.8.0
+
+# Visualization
+matplotlib>=3.4.0
+seaborn>=0.11.0
+
+# Optional: Flask for API deployment
+# flask>=2.0.0
+
+# Optional: Jupyter for notebooks
+# jupyter>=1.0.0
+# ipykernel>=6.0.0

@@ -1,0 +1,68 @@
+# Data files (CSV datasets are too large for Git)
+*.csv
+cell2cell*.csv
+
+# Model artifacts (save locally, not in Git)
+*.pkl
+*.pickle
+*.joblib
+*.h5
+*.json
+xgb_*.json
+rf_*.pkl
+*_model.*
+
+# Scaler & preprocessing components
+*_scaler.pkl
+*_imputer.pkl
+feature_names.txt
+
+# Output plots
+*.png
+*.jpg
+*.jpeg
+*.pdf
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+.eggs/
+
+# Virtual environments
+venv/
+env/
+.venv/
+.env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.sublime-project
+*.sublime-workspace
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+
+# Logs
+*.log
+logs/
